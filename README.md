@@ -1,4 +1,5 @@
 Leave Management System
+
 📌 Project Overview
 
 The Leave Management System is a web-based application developed to help organizations manage employee leave requests efficiently. It allows employees to apply for leave and administrators to review, approve, or reject those requests.
@@ -14,11 +15,13 @@ Approve or reject leave requests
 Employee management
 Leave status tracking
 Secure authentication
+
 🛠️ Technologies Used
 Backend: Laravel (PHP Framework)
 Frontend: HTML, CSS, Bootstrap
 Database: MySQL
 Version Control: Git & GitHub
+
 📂 Project Structure
 Leave-Management-System
 │
@@ -31,14 +34,16 @@ Leave-Management-System
 ├── routes/
 ├── storage/
 └── tests/
+
 ⚙️ Installation Guide
 1. Clone the Repository
 git clone https://github.com/your-username/leave-management-system.git
 2. Navigate to Project Folder
 cd leave-management-system
 3. Install Dependencies
+   
 composer install
-4. Configure Environment
+5. Configure Environment
 
 Copy the example environment file:
 
@@ -48,20 +53,25 @@ Update the database configuration in the .env file.
 
 5. Generate Application Key
 php artisan key:generate
-6. Run Database Migrations
+
+7. Run Database Migrations
 php artisan migrate
-7. Start the Development Server
+
+9. Start the Development Server
 php artisan serve
 
 Open your browser and go to:
 
 http://127.0.0.1:8000
+
 👤 User Roles
 Employee
 Apply for leave
 View leave status
 View leave history
+
 Admin
 Manage employees
 View all leave requests
 Approve or reject leave requests
+
