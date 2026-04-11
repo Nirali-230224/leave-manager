@@ -76,7 +76,22 @@ View all leave requests
 Approve or reject leave requests
 
 Screenshots
-1. Dashboard
+
+1. Login Page
+   <img width="1906" height="854" alt="image" src="https://github.com/user-attachments/assets/e7fc0ee2-6acd-49f0-b27b-794841f240f8" />
+
+2. Dashboard
     <img width="1912" height="861" alt="image" src="https://github.com/user-attachments/assets/09dcde94-cfde-4ece-bc98-9c9e8568d22d" />
+
+3. Employees list
+     <img width="1878" height="855" alt="image" src="https://github.com/user-attachments/assets/8d32a9de-025f-4203-aad3-58a527bd42c3" />
+
+4. Leave apply
+     <img width="1918" height="866" alt="image" src="https://github.com/user-attachments/assets/423afcde-8e6f-4c9a-98c8-a1b7e43e099e" />
+
+5. Permission manage
+     <img width="1904" height="870" alt="image" src="https://github.com/user-attachments/assets/6e33c941-5fd7-4beb-bede-24a0d1fda994" />
+
+
 
 
