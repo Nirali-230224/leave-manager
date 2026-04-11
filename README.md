@@ -75,3 +75,8 @@ Manage employees
 View all leave requests
 Approve or reject leave requests
 
+Screenshots
+1. Dashboard
+    <img width="1912" height="861" alt="image" src="https://github.com/user-attachments/assets/09dcde94-cfde-4ece-bc98-9c9e8568d22d" />
+
+
